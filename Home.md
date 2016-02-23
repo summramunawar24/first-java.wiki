@@ -7,7 +7,6 @@
 ##                                                    SMESTER 
 
 
-***
 
      #  CLASS:
      A class can be defined as a template/blue print that describes the behaviors/states that object of its type support.
@@ -48,6 +47,7 @@ public class Puppy{
    }
 
    public Puppy(String name){
+
       // This constructor has one parameter, name.
    }
 }
