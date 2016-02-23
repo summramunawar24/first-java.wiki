@@ -9,7 +9,7 @@
 
 ***
 
- # CLASS:
+    ##  CLASS:
      A class can be defined as a template/blue print that describes the behaviors/states that object of its type support.
 
 * 	When we create class in java the first step is keyword class and then name of the class or identifier .
@@ -50,9 +50,9 @@ public class Puppy{
    public Puppy(String name){
       // This constructor has one parameter, name.
    }
-}•	##
+}
 
-* #  GETTER:
+*  ##  GETTER:
 
 Getter get the value of the private variable in the same class and the other class. Returen keyword is use in the getter for returen the value  and the data type of the private variable is allways defined(use).
  
@@ -64,10 +64,10 @@ private String myField; //"private" means access to this is restricted
 public String getMyField()
 {
      //include validation, logic, logging or whatever you like here
-    return this.myField	##;
-}•
+    return this.myField	;
+}
 
-* #  SETTER:
+* ## SETTER:
 
 Setter set the value of the private variable in the same class and the other class.it have no data type for set the private variable.void keyword is use instead the data type.
 
@@ -81,7 +81,7 @@ public void setMyField(String value)
 
 Data type is defined in the brakets and the value that is set .like (string no	##thing).•
 
-*  # Access Modifiers: 
+*  ## Access Modifiers: 
 
 There are two types of modifiers in java: access modifiers and non-access modifiers.
 The access modifiers in java specifies accessibility (scope) of a data member, method, constructor or class.
