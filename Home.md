@@ -33,8 +33,10 @@ Class (name of the class)
 
 
                 Java class has mainly two type of access level:
-             ** Default:** class objects are accessible only inside the package.
-              **Public:** class objects are accessible in code in any package.
+
+              **Default:** class objects are accessible only inside the package.
+
+             ** Public: **class objects are accessible in code in any package.
 
          A class can contain any of the following variable types.
 
@@ -80,7 +82,7 @@ public String getMyField()
 
 ***
 
- #   SETTER:
+  # SETTER:
 
 Setter set the value of the private variable in the same class and the other class.it have no data type for set the private variable.void keyword is use instead the data type.
 
@@ -96,7 +98,7 @@ Data type is defined in the brakets and the value that is set .like (string noth
 
 ***
 
-    # Access Modifiers: 
+    ** Access Modifiers:** 
 
 There are two types of modifiers in java: access modifiers and non-access modifiers.
 The access modifiers in java specifies accessibility (scope) of a data member, method, constructor or class.
