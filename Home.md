@@ -8,7 +8,7 @@
 
 
 
-     #  CLASS:
+      #  CLASS:
      A class can be defined as a template/blue print that describes the behaviors/states that object of its type support.
 
 * 	When we create class in java the first step is keyword class and then name of the class or identifier .
