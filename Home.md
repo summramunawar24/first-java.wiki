@@ -39,6 +39,7 @@ Class (name of the class)
          A class can contain any of the following variable types.
 
    **Local variables:** Variables defined inside methods, constructors or blocks are called local variables. The variable will be declared and initialized within the method and the variable will be destroyed when the method has completed.
+
    **Class variables:** Class variables are variables declared with in a class,
 outside any method, with the static keyword.
 
@@ -95,7 +96,7 @@ Data type is defined in the brakets and the value that is set .like (string noth
 
 ***
 
- #  Access Modifiers: 
+    # Access Modifiers: 
 
 There are two types of modifiers in java: access modifiers and non-access modifiers.
 The access modifiers in java specifies accessibility (scope) of a data member, method, constructor or class.
