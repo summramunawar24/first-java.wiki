@@ -27,21 +27,19 @@ Class (name of the class)
 ***
 
 
-#  Access level of class:
+#      Access level of class:
 
 ***
 
 
                 Java class has mainly two type of access level:
-
-#              Default: class objects are accessible only inside the package.
-
-#              Public: class objects are accessible in code in any package.
+             ** Default:** class objects are accessible only inside the package.
+              **Public:** class objects are accessible in code in any package.
 
          A class can contain any of the following variable types.
 
-#   Local variables: Variables defined inside methods, constructors or blocks are called local variables. The variable will be declared and initialized within the method and the variable will be destroyed when the method has completed.
-#   Class variables: Class variables are variables declared with in a class,
+   **Local variables:** Variables defined inside methods, constructors or blocks are called local variables. The variable will be declared and initialized within the method and the variable will be destroyed when the method has completed.
+   **Class variables:** Class variables are variables declared with in a class,
 outside any method, with the static keyword.
 
 #   Constructors:
