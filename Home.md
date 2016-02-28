@@ -7,7 +7,7 @@
 
 
 
-       # CLASS
+#        CLASS
      A class can be defined as a template/blue print that describes the behaviors/states that object of its type support.
 	When we create class in java the first step is keyword class and then name of the class or identifier .
  	Next is class body which starts with curly braces {} and between this all things related with that class means their property and method will come here.
